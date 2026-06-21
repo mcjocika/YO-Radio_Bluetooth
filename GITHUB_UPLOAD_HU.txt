@@ -1,0 +1,22 @@
+1. GitHubon hozz létre egy üres repository-t, például:
+   yoradio-esp32-bt-speaker
+
+2. A ZIP-et csomagold ki.
+
+3. Nyiss terminált ebben a mappában.
+
+4. Futtasd:
+
+git init
+git add .
+git commit -m "Initial yoRadio ESP32 BT speaker build"
+git branch -M main
+git remote add origin https://github.com/FELHASZNALONEV/yoradio-esp32-bt-speaker.git
+git push -u origin main
+
+5. Másik gépen már csak:
+
+git clone https://github.com/FELHASZNALONEV/yoradio-esp32-bt-speaker.git
+cd yoradio-esp32-bt-speaker
+pio run -t upload
+pio run -t uploadfs
